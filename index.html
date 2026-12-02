@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coachly - Good coaching is good teaching</title>
+  <meta name="description" content="Online courses taught by great coaches. Learn, graduate and get to work." />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Saira:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="dist/output.css" />
+</head>
+<body class="bg-white">
+
+  <!-- ========================= NAVBAR ========================= -->
+  <header class="sticky top-0 z-50 bg-white/95 shadow-sm backdrop-blur">
+    <nav class="container-x flex h-20 items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2" aria-label="Coachly home">
+        <span class="grid h-11 w-11 place-items-center rounded-full bg-gradient-to-br from-brand-700 to-sky-400 font-display text-xl font-bold text-white">C</span>
+        <span class="leading-tight">
+          <span class="block font-display text-lg font-bold text-ink">Coachly</span>
+          <span class="block text-[10px] text-slate-500">Learn from the best coaches</span>
+        </span>
+      </a>
+
+      <ul class="hidden items-center gap-10 font-display font-semibold text-ink lg:flex">
+        <li><a href="#home" class="transition hover:text-brand-600">Home</a></li>
+        <li><a href="#why" class="transition hover:text-brand-600">About</a></li>
+        <li><a href="#courses" class="transition hover:text-brand-600">Courses</a></li>
+        <li><a href="#contact" class="transition hover:text-brand-600">Contact</a></li>
+      </ul>
+
+      <div class="hidden items-center gap-4 lg:flex">
+        <button type="button" class="relative text-ink transition hover:text-brand-600" aria-label="Cart, 0 items">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9Z" stroke-linejoin="round"/><path d="M8 9l4-6 4 6" stroke-linecap="round"/></svg>
+          <span class="absolute -right-2 -top-2 grid h-4 w-4 place-items-center rounded-full bg-teal-500 text-[9px] font-bold text-white">0</span>
+        </button>
+        <button type="button" class="text-ink transition hover:text-brand-600" aria-label="Account">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18.5a6.5 6.5 0 0 1 11 0" stroke-linecap="round"/></svg>
+        </button>
+        <button type="button" class="text-ink transition hover:text-brand-600" aria-label="Search">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+        </button>
+        <a href="#" class="ml-6 font-medium text-ink underline underline-offset-4 transition hover:text-brand-600">Login</a>
+        <a href="#" class="btn-gradient">Signup</a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button type="button" id="menu-btn" class="rounded-lg p-2 text-ink lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden border-t border-slate-100 bg-white lg:hidden">
+      <ul class="container-x flex flex-col gap-1 py-4 font-display font-semibold">
+        <li><a href="#home" class="block rounded-lg px-3 py-2 hover:bg-slate-50">Home</a></li>
+        <li><a href="#why" class="block rounded-lg px-3 py-2 hover:bg-slate-50">About</a></li>
+        <li><a href="#courses" class="block rounded-lg px-3 py-2 hover:bg-slate-50">Courses</a></li>
+        <li><a href="#contact" class="block rounded-lg px-3 py-2 hover:bg-slate-50">Contact</a></li>
+        <li class="mt-2 flex gap-3 px-3">
+          <a href="#" class="flex-1 rounded-lg border border-slate-300 py-2 text-center">Login</a>
+          <a href="#" class="btn-gradient flex-1">Signup</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================= HERO ========================= -->
+    <section id="home" class="relative overflow-hidden bg-[#4b1fc9] text-white">
+      <!-- soft background glows -->
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_60%,rgba(120,80,255,0.55),transparent_45%),radial-gradient(ellipse_at_80%_40%,rgba(255,255,255,0.85),rgba(170,150,255,0.35)_25%,transparent_45%)]"></div>
+
+      <div class="container-x relative grid items-center gap-10 pt-16 lg:grid-cols-2 lg:pt-20">
+        <div class="pb-10 lg:pb-28">
+          <p class="font-display text-xs font-semibold uppercase tracking-[0.25em] text-white/85 sm:text-sm">Successful coaches are visionaries</p>
+          <h1 class="mt-5 text-4xl font-bold leading-[1.1] sm:text-5xl xl:text-6xl">
+            Good <span class="text-[#3d8bff]">coaching</span> is good teaching &amp; nothing else.
+          </h1>
+
+          <div class="mt-10 flex flex-wrap items-center gap-6">
+            <a href="#courses" class="rounded-md border-2 border-white px-6 py-3 font-display font-semibold transition hover:bg-white hover:text-brand-700">View Courses</a>
+            <a href="#subscribe" class="font-display font-semibold transition hover:text-white/75">Get Free Consultation</a>
+          </div>
+
+          <form class="mt-10 flex max-w-md items-center gap-2 rounded-md bg-white p-2 shadow-xl" role="search" onsubmit="event.preventDefault()">
+            <label for="hero-search" class="sr-only">What do you want to learn today?</label>
+            <input id="hero-search" type="search" placeholder="What do you want to learn today?" class="min-w-0 flex-1 bg-transparent px-3 py-2 font-display text-sm text-ink placeholder:text-ink/80 focus:outline-none" />
+            <button type="submit" class="flex items-center gap-2 rounded-md bg-gradient-to-r from-[#2a1fb0] to-[#6a4be6] px-5 py-2.5 font-display text-sm font-semibold transition hover:brightness-110">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+              Search
+            </button>
+          </form>
+        </div>
+
+        <div class="relative flex justify-center lg:justify-end">
+          <!-- quote card -->
+          <figure class="absolute left-0 top-0 z-10 hidden max-w-[16rem] border-l border-sky-400/70 py-3 pl-6 xl:block">
+            <span class="absolute -left-3 top-1/2 grid h-6 w-6 -translate-y-1/2 place-items-center rounded-full bg-sky-500 text-xs font-bold">“</span>
+            <figcaption class="font-display text-sm font-semibold">Shyam</figcaption>
+            <blockquote class="mt-1 font-display text-sm font-medium leading-snug text-white/95">In a coaching role, you ask the questions and rely more on your staff, who become the experts, to provide the information.</blockquote>
+            <p class="mt-2 text-xs font-semibold text-sky-300">★ 4.9</p>
+          </figure>
+
+          <!-- decorative arch -->
+          <div class="pointer-events-none absolute -bottom-1 left-[-8%] hidden h-64 w-48 rounded-t-full border-2 border-white/25 lg:block">
+            <div class="absolute inset-3 rounded-t-full border border-dashed border-white/30"></div>
+            <div class="absolute inset-6 rounded-t-full border-2 border-white/20"></div>
+          </div>
+
+          <img src="images/hero-woman.png" alt="Smiling coach holding a laptop" width="558" height="922"
+               class="relative w-64 sm:w-80 lg:w-[22rem] [mask-image:radial-gradient(ellipse_50%_50%_at_50%_50%,#000_70%,transparent_100%)]" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TRUSTED BY ========================= -->
+    <section aria-label="Our learners work at" class="bg-gradient-to-r from-[#5a22e6] via-[#7b2fe0] to-[#7f8af0] py-7">
+      <ul class="container-x grid grid-cols-3 items-center gap-x-6 gap-y-5 text-white/95 sm:grid-cols-6">
+        <li class="flex items-center justify-center gap-1.5 text-lg font-semibold"><span class="grid h-6 w-6 place-items-center rounded-full bg-white text-[10px] text-[#6a2be2]">◉</span>Spotify</li>
+        <li class="text-center font-sans text-xl font-bold tracking-tight">amazon</li>
+        <li class="flex items-center justify-center gap-1.5 text-lg font-semibold"><span class="grid h-6 w-6 place-items-center rounded-full bg-white text-[10px] text-[#6a2be2]">◉</span>Spotify</li>
+        <li class="text-center"><span class="block text-xs tracking-[0.35em]">ılıılı</span><span class="block font-semibold tracking-widest">CISCO</span></li>
+        <li class="text-center text-xl font-medium">logitech</li>
+        <li class="text-center font-sans text-xl font-bold tracking-tight">amazon</li>
+      </ul>
+    </section>
+
+    <!-- ========================= FEATURED COURSES ========================= -->
+    <section id="courses" class="relative bg-gradient-to-b from-white to-[#dceafd] py-20">
+      <span class="pointer-events-none absolute left-[8%] top-16 hidden h-14 w-14 rounded-full border-[10px] border-sky-200 md:block"></span>
+      <div class="container-x">
+        <div class="text-center">
+          <h2 class="section-title">Featured <span class="text-[#3b82f6]">Course</span></h2>
+          <p class="mt-2 font-display text-xs font-semibold uppercase tracking-[0.2em] text-ink sm:text-sm">The feature courses are we invented our teaching part</p>
+        </div>
+
+        <div class="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- card -->
+          <article class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="images/course-1.png" alt="3D map with location pins" class="aspect-[511/314] w-full object-cover" loading="lazy" />
+            <div class="p-5">
+              <div class="flex justify-between text-xs text-slate-600"><span>1,957 Students</span><span>01h 59m</span></div>
+              <h3 class="mt-3 font-sans text-lg font-semibold leading-snug text-ink">Motion Graphics: Create a Nice Typography Animation</h3>
+              <div class="mt-5 flex items-center justify-between"><span class="font-semibold">Rs.499</span><button class="text-ink transition hover:text-brand-600" aria-label="Add Motion Graphics to cart"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 7H6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></button></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="images/course-2.png" alt="3D jigsaw puzzle pieces" class="aspect-[511/314] w-full object-cover" loading="lazy" />
+            <div class="p-5">
+              <div class="flex justify-between text-xs text-slate-600"><span>9,575 Students</span><span>01h 59m</span></div>
+              <h3 class="mt-3 font-sans text-lg font-semibold leading-snug text-ink">Advance PHP knowledge with JS to make smart web</h3>
+              <div class="mt-5 flex items-center justify-between"><span class="font-semibold">Rs.499</span><button class="text-ink transition hover:text-brand-600" aria-label="Add Advance PHP to cart"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 7H6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></button></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="images/course-3.png" alt="Rocket launching from a laptop" class="aspect-[511/314] w-full object-cover" loading="lazy" />
+            <div class="p-5">
+              <div class="flex justify-between text-xs text-slate-600"><span>2,957 Students</span><span>02h 49m</span></div>
+              <h3 class="mt-3 font-sans text-lg font-semibold leading-snug text-ink">Education Software and PHP and JS System Script</h3>
+              <div class="mt-5 flex items-center justify-between"><span class="font-semibold">Rs.499</span><button class="text-ink transition hover:text-brand-600" aria-label="Add Education Software to cart"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 7H6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></button></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="images/course-4.png" alt="Coin stacks with a rising arrow" class="aspect-[511/314] w-full object-cover" loading="lazy" />
+            <div class="p-5">
+              <div class="flex justify-between text-xs text-slate-600"><span>5,457 Students</span><span>01h 49m</span></div>
+              <h3 class="mt-3 font-sans text-lg font-semibold leading-snug text-ink">The Complete Financial Analyst Training &amp; Investing</h3>
+              <div class="mt-5 flex items-center justify-between"><span class="font-semibold">Rs.499</span><button class="text-ink transition hover:text-brand-600" aria-label="Add Financial Analyst course to cart"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 7H6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></button></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="images/course-5.png" alt="Airplane flying over a map" class="aspect-[511/314] w-full object-cover" loading="lazy" />
+            <div class="p-5">
+              <div class="flex justify-between text-xs text-slate-600"><span>595 Students</span><span>01h 49m</span></div>
+              <h3 class="mt-3 font-sans text-lg font-semibold leading-snug text-ink">Marketing 2023: Complete Guide To Instagram Growth</h3>
+              <div class="mt-5 flex items-center justify-between"><span class="font-semibold">Rs.499</span><button class="text-ink transition hover:text-brand-600" aria-label="Add Marketing 2023 to cart"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 7H6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></button></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-2xl bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <img src="images/course-6.png" alt="Bank building with floating money" class="aspect-[511/314] w-full object-cover" loading="lazy" />
+            <div class="p-5">
+              <div class="flex justify-between text-xs text-slate-600"><span>458 Students</span><span>03h 00m</span></div>
+              <h3 class="mt-3 font-sans text-lg font-semibold leading-snug text-ink">Learn 3D Modelling and Design for Beginners</h3>
+              <div class="mt-5 flex items-center justify-between"><span class="font-semibold">Rs.499</span><button class="text-ink transition hover:text-brand-600" aria-label="Add 3D Modelling to cart"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11L21 7H6.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg></button></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-12 text-center">
+          <a href="#categories" class="btn-gradient">Explore courses</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= WHY LEARN ========================= -->
+    <section id="why" class="relative overflow-hidden bg-gradient-to-br from-[#5b8def] via-[#6a5ae6] to-[#4b1fd0] py-20 text-white">
+      <div class="pointer-events-none absolute -left-24 top-10 hidden h-48 w-52 rounded-full border-2 border-white/25 md:block">
+        <div class="absolute inset-4 rounded-full border border-dashed border-white/30"></div>
+      </div>
+      <div class="container-x relative">
+        <div class="mx-auto max-w-xl text-center">
+          <h2 class="font-display text-3xl font-bold sm:text-4xl">Why <span class="text-[#1d4ed8]">learn</span> with our courses?</h2>
+          <p class="mt-4 text-lg text-white/90">We are providing the best courses and top classes. And extraordinary placement training.....</p>
+        </div>
+
+        <div class="mx-auto mt-16 grid max-w-4xl gap-12 text-center sm:grid-cols-3 sm:gap-0">
+          <div class="px-6 sm:border-r sm:border-dashed sm:border-white/50">
+            <svg class="mx-auto h-14 w-14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="24" rx="2"/><path d="M2 38h44" stroke-linecap="round"/><circle cx="20" cy="20" r="3"/><path d="M14 30a6 6 0 0 1 12 0"/><rect x="26" y="4" width="14" height="10" rx="2"/><path d="m31 7 4 2-4 2Z"/></svg>
+            <h3 class="mt-5 text-xl font-semibold">01. Learn</h3>
+            <p class="mt-3 font-display text-sm font-medium text-white/90">Learn continually. There is always “one more thing” to learn.</p>
+          </div>
+          <div class="px-6 sm:border-r sm:border-dashed sm:border-white/50">
+            <svg class="mx-auto h-14 w-14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 48 48"><path d="M4 18 24 9l20 9-20 9Z" stroke-linejoin="round"/><path d="M12 22v9c0 3 5 6 12 6s12-3 12-6v-9"/><path d="M8 20v14" stroke-linecap="round"/><circle cx="8" cy="36" r="2"/></svg>
+            <h3 class="mt-5 text-xl font-semibold">02. Graduate</h3>
+            <p class="mt-3 font-display text-sm font-medium text-white/90">Be bold, be courageous, be your best.</p>
+          </div>
+          <div class="px-6">
+            <svg class="mx-auto h-14 w-14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 48 48"><circle cx="18" cy="12" r="6"/><path d="M8 34c0-6 4-11 10-11s10 5 10 11"/><rect x="22" y="22" width="20" height="14" rx="2"/><path d="M20 40h24" stroke-linecap="round"/><circle cx="32" cy="29" r="1.5"/></svg>
+            <h3 class="mt-5 text-xl font-semibold">03. Work</h3>
+            <p class="mt-3 font-display text-sm font-medium text-white/90">Great companies are built in the office, with hard work put in by a team.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TOP CATEGORIES ========================= -->
+    <section id="categories" class="bg-gradient-to-b from-white to-[#dceafd] py-20">
+      <div class="container-x">
+        <div class="text-center">
+          <h2 class="section-title">Top <span class="text-accent">Categories</span></h2>
+          <p class="mt-2 font-display text-lg font-medium text-slate-600">100+ unique online course list designs</p>
+        </div>
+
+        <ul class="mt-14 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
+          <li><a href="#courses" class="flex h-full flex-col items-center rounded-2xl border-2 border-sky-500 bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+            <span class="grid h-14 w-14 place-items-center rounded-lg bg-[#e43b5c] text-white"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3Z" stroke-linejoin="round"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12" stroke-linecap="round"/></svg></span>
+            <span class="mt-5 font-display text-lg font-semibold leading-tight">Digital Marketing</span>
+            <span class="mt-4 text-xs font-semibold text-slate-600">25 Courses</span></a></li>
+          <li><a href="#courses" class="flex h-full flex-col items-center rounded-2xl border-2 border-transparent bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:border-sky-500 hover:shadow-lg">
+            <span class="grid h-14 w-14 place-items-center rounded-lg bg-[#56b38b] text-white"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M10 12l-2 2 2 2M14 12l2 2-2 2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="mt-5 font-display text-lg font-semibold leading-tight">Web Development</span>
+            <span class="mt-4 text-xs font-semibold text-slate-600">16 Courses</span></a></li>
+          <li><a href="#courses" class="flex h-full flex-col items-center rounded-2xl border-2 border-transparent bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:border-sky-500 hover:shadow-lg">
+            <span class="grid h-14 w-14 place-items-center rounded-lg bg-[#7c4ddb] text-white"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4M9 13l6-6M13 7h2v2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <span class="mt-5 font-display text-lg font-semibold leading-tight">Art &amp; Humanities</span>
+            <span class="mt-4 text-xs font-semibold text-slate-600">76 Courses</span></a></li>
+          <li><a href="#courses" class="flex h-full flex-col items-center rounded-2xl border-2 border-transparent bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:border-sky-500 hover:shadow-lg">
+            <span class="grid h-14 w-14 place-items-center rounded-lg bg-[#f5b335] text-white"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v8M9 11h6" stroke-linecap="round"/><ellipse cx="12" cy="18" rx="8" ry="3"/><ellipse cx="12" cy="18" rx="4" ry="1.3"/></svg></span>
+            <span class="mt-5 font-display text-lg font-semibold leading-tight">Personal Development</span>
+            <span class="mt-4 text-xs font-semibold text-slate-600">22 Courses</span></a></li>
+          <li><a href="#courses" class="flex h-full flex-col items-center rounded-2xl border-2 border-transparent bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:border-sky-500 hover:shadow-lg">
+            <span class="grid h-14 w-14 place-items-center rounded-lg bg-[#22a38c] text-white"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9Z" stroke-linejoin="round"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9" stroke-linejoin="round"/></svg></span>
+            <span class="mt-5 font-display text-lg font-semibold leading-tight">IT and Software</span>
+            <span class="mt-4 text-xs font-semibold text-slate-600">110 Courses</span></a></li>
+          <li><a href="#courses" class="flex h-full flex-col items-center rounded-2xl border-2 border-transparent bg-white p-6 text-center shadow-sm transition hover:-translate-y-1 hover:border-sky-500 hover:shadow-lg">
+            <span class="grid h-14 w-14 place-items-center rounded-lg bg-[#27c46e] text-white"><svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 20h20" stroke-linecap="round"/><circle cx="12" cy="10" r="3"/><path d="M12 7V5" stroke-linecap="round"/></svg></span>
+            <span class="mt-5 font-display text-lg font-semibold leading-tight">Graphic Design</span>
+            <span class="mt-4 text-xs font-semibold text-slate-600">85 Courses</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================= SUBSCRIBE ========================= -->
+    <section id="subscribe" class="relative bg-white py-20">
+      <div class="container-x relative">
+        <span class="pointer-events-none absolute -left-1 bottom-[-1.5rem] hidden h-10 w-10 rotate-12 rounded-md bg-sky-400/80 [clip-path:polygon(50%_0,100%_100%,0_100%)] md:block"></span>
+        <span class="pointer-events-none absolute -right-1 bottom-[-2.5rem] hidden h-8 w-8 -rotate-12 bg-sky-500 [clip-path:polygon(50%_0,100%_100%,0_100%)] md:block"></span>
+
+        <div class="relative mx-auto max-w-5xl overflow-hidden rounded-2xl bg-gradient-to-br from-[#b7c8fb] via-[#7b5ff6] to-[#e83df2] px-6 py-14 text-center text-white sm:px-16">
+          <span class="pointer-events-none absolute left-1/2 top-2 h-16 w-16 -translate-x-[140%] rotate-12 rounded-xl bg-[#6a4ef0]/70 [clip-path:polygon(50%_0,100%_100%,0_100%)]"></span>
+          <!-- student photos -->
+          <img src="images/student-1.png" alt="" class="absolute left-[5%] top-[14%] hidden h-14 w-14 rounded-full ring-2 ring-white/60 md:block" />
+          <img src="images/student-2.png" alt="" class="absolute left-[14%] top-[40%] hidden h-14 w-14 rounded-full ring-2 ring-white/60 md:block" />
+          <img src="images/student-6.png" alt="" class="absolute bottom-[15%] left-[7%] hidden h-14 w-14 rounded-full ring-2 ring-white/60 md:block" />
+          <img src="images/student-4.png" alt="" class="absolute right-[6%] top-[14%] hidden h-14 w-14 rounded-full ring-2 ring-white/60 md:block" />
+          <img src="images/student-5.png" alt="" class="absolute right-[14%] top-[45%] hidden h-14 w-14 rounded-full ring-2 ring-white/60 md:block" />
+          <img src="images/student-3.png" alt="" class="absolute bottom-[15%] right-[4%] hidden h-14 w-14 rounded-full ring-2 ring-white/60 md:block" />
+
+          <h2 class="relative mx-auto max-w-md font-display text-3xl font-semibold leading-tight sm:text-4xl">Subscribe For Get Update Every New Courses</h2>
+          <p class="relative mt-5 font-display text-white/85">20k+ students daily learn with Coachly. Subscribe for new courses.</p>
+
+          <form id="subscribe-form" class="relative mx-auto mt-8 flex max-w-md overflow-hidden rounded-md" novalidate>
+            <label for="email" class="sr-only">Email address</label>
+            <input id="email" type="email" required placeholder="enter your email" class="min-w-0 flex-1 bg-white/25 px-5 py-4 font-display text-white placeholder:text-white/80 focus:bg-white/35 focus:outline-none" />
+            <button type="submit" class="bg-[#1037d0] px-6 font-display font-semibold transition hover:bg-[#0b2aa6] sm:px-10">Subscribe</button>
+          </form>
+          <p id="subscribe-msg" class="relative mt-3 min-h-5 font-display text-sm" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= VIDEO ========================= -->
+    <section class="bg-gradient-to-b from-white to-[#e4eefd] pb-20 pt-6">
+      <div class="container-x">
+        <div class="relative mx-auto max-w-3xl">
+          <img src="images/video-thumb.png" alt="Student learning on a laptop" class="w-full rounded-3xl object-cover shadow-xl" loading="lazy" />
+          <button type="button" class="absolute left-1/2 top-1/2 grid h-20 w-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white/40 backdrop-blur transition hover:scale-105" aria-label="Play video">
+            <span class="grid h-14 w-14 place-items-center rounded-full bg-gradient-to-br from-[#2bb673] to-[#7a4fe0] text-white shadow-lg">
+              <svg class="ml-1 h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></svg>
+            </span>
+          </button>
+          <img src="images/shapes.png" alt="" class="pointer-events-none absolute -bottom-10 -right-6 hidden w-28 sm:block lg:-right-16 lg:w-36" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TESTIMONIALS ========================= -->
+    <section class="relative bg-gradient-to-b from-[#e4eefd] to-[#f3f7ff] pb-24 pt-10">
+      <span class="pointer-events-none absolute left-[6%] top-6 hidden h-12 w-12 rotate-[-20deg] rounded-full bg-sky-300/70 [clip-path:polygon(0_0,100%_0,100%_60%,0_100%)] md:block"></span>
+      <div class="container-x">
+        <div class="text-center">
+          <h2 class="font-display text-3xl font-bold text-accent sm:text-4xl">Testimonials</h2>
+          <p class="mt-3 font-display text-lg font-medium text-ink">What our student say about us</p>
+        </div>
+
+        <div id="testimonials" class="mt-16 grid items-start gap-8 md:grid-cols-3 md:gap-0">
+          <figure class="relative rounded-md bg-white px-6 pb-6 pt-12 shadow-md md:mt-10">
+            <img src="images/testimonial-1.png" alt="Student photo" class="absolute -top-8 left-1/2 h-16 w-14 -translate-x-1/2 rounded-full object-cover" loading="lazy" />
+            <blockquote class="font-display text-sm font-medium leading-relaxed text-slate-500">Such an amazing trainer and easy to understand the entire syllabus. The guidance is super and the way of explaining is very good.</blockquote>
+            <p class="mt-4 text-lg tracking-wide text-amber-400" aria-label="Rated 4 out of 5">★★★★<span class="text-violet-200">★</span></p>
+          </figure>
+          <figure class="relative z-10 rounded-md bg-white px-6 pb-6 pt-12 shadow-xl">
+            <img src="images/testimonial-2.png" alt="Student photo" class="absolute -top-8 left-1/2 h-16 w-14 -translate-x-1/2 rounded-full object-cover" loading="lazy" />
+            <blockquote class="font-display text-sm font-medium leading-relaxed text-slate-500">Such an amazing trainer and easy to understand the entire syllabus. The guidance is super and the way of explaining is very good.</blockquote>
+            <p class="mt-4 text-lg tracking-wide text-amber-400" aria-label="Rated 4 out of 5">★★★★<span class="text-violet-200">★</span></p>
+          </figure>
+          <figure class="relative rounded-md bg-white px-6 pb-6 pt-12 shadow-md md:mt-10">
+            <img src="images/testimonial-3.png" alt="Student photo" class="absolute -top-8 left-1/2 h-16 w-14 -translate-x-1/2 rounded-full object-cover" loading="lazy" />
+            <blockquote class="font-display text-sm font-medium leading-relaxed text-slate-500">Such an amazing trainer and easy to understand the entire syllabus. The guidance is super and the way of explaining is very good.</blockquote>
+            <p class="mt-4 text-lg tracking-wide text-amber-400" aria-label="Rated 4 out of 5">★★★★<span class="text-violet-200">★</span></p>
+          </figure>
+        </div>
+
+        <div class="mt-10 flex justify-end gap-2">
+          <button type="button" class="grid h-8 w-8 place-items-center rounded-full border border-accent text-accent transition hover:bg-accent hover:text-white" aria-label="Previous testimonial">‹</button>
+          <button type="button" class="grid h-8 w-8 place-items-center rounded-full border border-accent text-accent transition hover:bg-accent hover:text-white" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer id="contact" class="bg-gradient-to-r from-[#a63ed6] via-[#7b55dc] to-[#4f73df]">
+    <div class="container-x grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_0.7fr]">
+      <div>
+        <h3 class="font-display text-2xl font-semibold text-ink">Connect</h3>
+        <a href="#" class="mt-5 inline-flex items-center gap-2 rounded-full bg-white/90 px-3 py-2" aria-label="Coachly home">
+          <span class="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-brand-700 to-sky-400 font-display font-bold text-white">C</span>
+          <span class="font-display font-bold text-ink">Coachly</span>
+        </a>
+        <address class="mt-5 max-w-xs font-display not-italic leading-relaxed text-ink/90">12 Learning Lane, Knowledge Park,<br />Bengaluru 560001</address>
+      </div>
+      <div>
+        <h3 class="font-display text-2xl font-semibold text-ink">Classes</h3>
+        <ul class="mt-5 space-y-3">
+          <li><a href="#" class="footer-link">Classroom courses</a></li>
+          <li><a href="#" class="footer-link">Virtual classroom courses</a></li>
+          <li><a href="#" class="footer-link">E-learning courses</a></li>
+          <li><a href="#" class="footer-link">Video Courses</a></li>
+          <li><a href="#" class="footer-link">Offline Courses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-display text-2xl font-semibold text-ink">Community</h3>
+        <ul class="mt-5 space-y-3">
+          <li><a href="#" class="footer-link">Learners</a></li>
+          <li><a href="#" class="footer-link">Partners</a></li>
+          <li><a href="#" class="footer-link">Developers</a></li>
+          <li><a href="#" class="footer-link">Transactions</a></li>
+          <li><a href="#" class="footer-link">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-display text-2xl font-semibold text-ink">Quick links</h3>
+        <ul class="mt-5 space-y-3">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#" class="footer-link">Professional Education</a></li>
+          <li><a href="#courses" class="footer-link">Courses</a></li>
+          <li><a href="#" class="footer-link">Admissions</a></li>
+          <li><a href="#" class="footer-link">Testimonial</a></li>
+          <li><a href="#" class="footer-link">Programs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-display text-2xl font-semibold text-ink">More</h3>
+        <ul class="mt-5 space-y-3">
+          <li><a href="#" class="footer-link">Press</a></li>
+          <li><a href="#" class="footer-link">Investors</a></li>
+          <li><a href="#" class="footer-link">Terms</a></li>
+          <li><a href="#" class="footer-link">Privacy</a></li>
+          <li><a href="#" class="footer-link">Help</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-[#5b5bd0]/60 py-5">
+      <ul class="flex justify-center gap-4 sm:gap-7">
+        <li><a href="#" aria-label="Instagram" class="grid h-12 w-12 place-items-center rounded-full bg-white transition hover:scale-110"><svg class="h-6 w-6" viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9ce34"/><stop offset=".5" stop-color="#ee2a7b"/><stop offset="1" stop-color="#6228d7"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="url(#ig)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="url(#ig)" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#ee2a7b"/></svg></a></li>
+        <li><a href="#" aria-label="WhatsApp" class="grid h-12 w-12 place-items-center rounded-full bg-white transition hover:scale-110"><svg class="h-6 w-6" viewBox="0 0 24 24"><path fill="#25d366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/><path fill="#fff" d="M17 14.4c-.3-.1-1.6-.8-1.8-.9-.3-.1-.4-.1-.6.1l-.8 1c-.2.2-.3.2-.6.1a6.8 6.8 0 0 1-3.4-3c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3Z"/></svg></a></li>
+        <li><a href="#" aria-label="Twitter" class="grid h-12 w-12 place-items-center rounded-full bg-white transition hover:scale-110"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="#1d9bf0"><path d="M22 5.9c-.7.3-1.5.5-2.4.6a4.1 4.1 0 0 0 1.8-2.3c-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.8.1a4.1 4.1 0 0 0 3.8 2.8A8.2 8.2 0 0 1 2 18.3 11.6 11.6 0 0 0 8.3 20c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2Z"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn" class="grid h-12 w-12 place-items-center rounded-full bg-white transition hover:scale-110"><svg class="h-6 w-6" viewBox="0 0 24 24"><rect width="24" height="24" rx="3" fill="#0a3fd8"/><path fill="#fff" d="M7 9.5h2.6V18H7Zm1.3-4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM11.2 9.5h2.5v1.2c.4-.7 1.2-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18h-2.6v-4c0-1 0-2.2-1.3-2.2s-1.6 1-1.6 2.1V18h-2.6Z"/></svg></a></li>
+        <li><a href="#" aria-label="YouTube" class="grid h-12 w-12 place-items-center rounded-full bg-white transition hover:scale-110"><svg class="h-6 w-6" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="4" fill="#ff0000"/><path fill="#fff" d="m10 9 5 3-5 3Z"/></svg></a></li>
+      </ul>
+    </div>
+    <p class="bg-[#5a3fe0] py-2 text-center font-display text-sm font-medium text-white">Copyright © <span id="year">2026</span> Coachly. All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("hidden") === false;
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    // Close the mobile menu after choosing a link
+    mobileMenu.querySelectorAll("a").forEach((link) =>
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+      })
+    );
+
+    // Subscribe form: simple email check and a friendly message
+    const form = document.getElementById("subscribe-form");
+    const email = document.getElementById("email");
+    const msg = document.getElementById("subscribe-msg");
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!email.validity.valid || !email.value.trim()) {
+        msg.textContent = "Please enter a valid email address.";
+        return;
+      }
+      msg.textContent = "Thanks for subscribing! We'll let you know about new courses.";
+      form.reset();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
