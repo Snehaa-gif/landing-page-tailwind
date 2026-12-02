@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@source "../index.html";
+
+@theme {
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-sans: "Saira", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-900: #2a1b9a;
+  --color-brand-700: #4a22d1;
+  --color-brand-600: #5b2be0;
+  --color-brand-500: #6d4cf0;
+  --color-accent: #1f3ed9;
+  --color-ink: #1e2a4a;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section-title { @apply font-display text-3xl font-bold text-ink sm:text-4xl; }
+  .btn-gradient { @apply inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-[#1f37a8] to-[#7a4fe0] px-6 py-2.5 font-semibold text-white shadow-md transition hover:brightness-110 hover:shadow-lg; }
+  .footer-link { @apply text-base font-medium text-ink/90 transition hover:text-white; }
+}
